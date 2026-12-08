@@ -1,0 +1,32 @@
+688 events over 23 h 57 min, 2026-11-30 00:01 → 2026-11-30 23:58 (UTC+01:00)
+timestamps resolve 1 ms · searched periods from 84 ms to 5 h 59 min
+
+CLOCK 1   every 5 min   measured 5 min 0.0001 s ± 371 µs
+  chance of this in clock-free input: 1 in 10^1322
+  sharp tick: about 290 events (42% of the input) ride on it; jitter ± 737 ms; 287 cycles
+  fires at minute 2 of every 5-minute block of the hour   cron: 2-59/5 * * * *
+  events land 7.1 s after the minute
+  ticking through the whole input (24 of 24 time slices)
+  next ticks due: 12-01 00:02:07 12-01 00:07:07 12-01 00:12:07
+
+             all events folded at the period (two cycles side by side)
+                          █                               █                  
+                          █                               █                  
+                          █                               █                  
+             ▁▂▂▁▂▁▂▁▂▁▁▁▁█▂▁▁▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▂▂▁▂▁▂▁▂▁▁▁▁█▂▁▁▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁
+             0       +1.25m  +2.5m   +3.75m  0       +1.25m  +2.5m   +3.75m  
+   00:01:20               █                               █                  
+   02:01:07        ░      █     ░      ░░   ░      ░      █     ░      ░░   ░
+   04:00:54      ░        █                      ░        █                  
+   06:00:40           ░░  █      ░ ░                  ░░  █      ░ ░         
+   08:00:27               █                               █                  
+   10:00:14   ░░          █                   ░░          █                  
+   12:00:01               █                               █                  
+   13:59:48               █                               █                  
+   15:59:35   ░        ░░ █                   ░        ░░ █                  
+   17:59:22    ░          █     ░    ░     ░   ░          █     ░    ░     ░ 
+   19:59:09               █                               █                  
+   21:58:56          ░    █               ░          ░    █               ░  
+             ↑ the same fold, one row per slice of time: a steady clock draws a vertical stripe
+
+a further sharp tick behind 6.1% of the events or more would also have shown

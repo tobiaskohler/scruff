@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 837 677" width="837" height="677" role="img" aria-label="scruff finds a cron job behind 42% of the errors in a day of logs, names the cron line and draws the folded pulse" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="837" height="677" rx="10" fill="#0d1117"/>
+<rect width="837" height="30" rx="10" fill="#161b22"/><rect y="20" width="837" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="5.5" fill="#ff5f57"/><circle cx="36" cy="15" r="5.5" fill="#febc2e"/><circle cx="54" cy="15" r="5.5" fill="#28c840"/>
+<text x="418.5" y="19.5" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">scruff</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="14" xml:space="preserve">
+<text x="18" y="50" fill="#3fb950">▶</text>
+<text x="34.9" y="50" fill="#ffffff" font-weight="700" textLength="303.5" lengthAdjust="spacingAndGlyphs">grep ERROR examples/app.log | scruff</text>
+<text x="18.0" y="69" fill="#e6edf3" font-weight="700" textLength="640.7" lengthAdjust="spacingAndGlyphs">688 events over 23 h 57 min, 2026-11-30 00:01 → 2026-11-30 23:58 (UTC+01:00)</text>
+<text x="18.0" y="88" fill="#6e7681" textLength="564.8" lengthAdjust="spacingAndGlyphs">timestamps resolve 1 ms · searched periods from 84 ms to 5 h 59 min</text>
+<text x="18.0" y="126" fill="#56d4dd" font-weight="700" textLength="59.0" lengthAdjust="spacingAndGlyphs">CLOCK 1</text>
+<text x="102.3" y="126" fill="#56d4dd" font-weight="700" textLength="92.7" lengthAdjust="spacingAndGlyphs">every 5 min</text>
+<text x="220.3" y="126" fill="#6e7681" textLength="269.8" lengthAdjust="spacingAndGlyphs">measured 5 min 0.0001 s ± 371 µs</text>
+<text x="34.9" y="145" fill="#e6edf3" textLength="404.6" lengthAdjust="spacingAndGlyphs">chance of this in clock-free input: 1 in 10^1322</text>
+<text x="34.9" y="164" fill="#e6edf3" textLength="733.4" lengthAdjust="spacingAndGlyphs">sharp tick: about 290 events (42% of the input) ride on it; jitter ± 737 ms; 287 cycles</text>
+<text x="34.9" y="183" fill="#e6edf3" textLength="446.8" lengthAdjust="spacingAndGlyphs">fires at minute 2 of every 5-minute block of the hour</text>
+<text x="506.9" y="183" fill="#3fb950" textLength="168.6" lengthAdjust="spacingAndGlyphs">cron: 2-59/5 * * * *</text>
+<text x="34.9" y="202" fill="#e6edf3" textLength="286.6" lengthAdjust="spacingAndGlyphs">events land 7.1 s after the minute</text>
+<text x="34.9" y="221" fill="#e6edf3" textLength="455.2" lengthAdjust="spacingAndGlyphs">ticking through the whole input (24 of 24 time slices)</text>
+<text x="34.9" y="240" fill="#e6edf3" textLength="505.8" lengthAdjust="spacingAndGlyphs">next ticks due: 12-01 00:02:07 12-01 00:07:07 12-01 00:12:07</text>
+<text x="127.6" y="278" fill="#6e7681" textLength="480.5" lengthAdjust="spacingAndGlyphs">all events folded at the period (two cycles side by side)</text>
+<text x="237.2" y="297" fill="#56d4dd" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="297" fill="#56d4dd" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="237.2" y="316" fill="#56d4dd" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="316" fill="#56d4dd" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="237.2" y="335" fill="#56d4dd" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="335" fill="#56d4dd" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="127.6" y="354" fill="#56d4dd" textLength="539.5" lengthAdjust="spacingAndGlyphs">▁▂▂▁▂▁▂▁▂▁▁▁▁█▂▁▁▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▂▂▁▂▁▂▁▂▁▁▁▁█▂▁▁▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁</text>
+<text x="127.6" y="373" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="195.0" y="373" fill="#6e7681" textLength="50.6" lengthAdjust="spacingAndGlyphs">+1.25m</text>
+<text x="262.5" y="373" fill="#6e7681" textLength="42.1" lengthAdjust="spacingAndGlyphs">+2.5m</text>
+<text x="329.9" y="373" fill="#6e7681" textLength="50.6" lengthAdjust="spacingAndGlyphs">+3.75m</text>
+<text x="397.4" y="373" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="464.8" y="373" fill="#6e7681" textLength="50.6" lengthAdjust="spacingAndGlyphs">+1.25m</text>
+<text x="532.2" y="373" fill="#6e7681" textLength="42.1" lengthAdjust="spacingAndGlyphs">+2.5m</text>
+<text x="599.7" y="373" fill="#6e7681" textLength="50.6" lengthAdjust="spacingAndGlyphs">+3.75m</text>
+<text x="43.3" y="392" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">00:01:20</text>
+<text x="237.2" y="392" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="392" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="43.3" y="411" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">02:01:07</text>
+<text x="178.2" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="237.2" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="287.8" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="346.8" y="411" fill="#e6edf3" textLength="16.9" lengthAdjust="spacingAndGlyphs">░░</text>
+<text x="388.9" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="447.9" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="506.9" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="557.5" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="616.5" y="411" fill="#e6edf3" textLength="16.9" lengthAdjust="spacingAndGlyphs">░░</text>
+<text x="658.7" y="411" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="43.3" y="430" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">04:00:54</text>
+<text x="161.3" y="430" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="237.2" y="430" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="431.1" y="430" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="506.9" y="430" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="43.3" y="449" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">06:00:40</text>
+<text x="203.5" y="449" fill="#e6edf3" textLength="16.9" lengthAdjust="spacingAndGlyphs">░░</text>
+<text x="237.2" y="449" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="296.2" y="449" fill="#e6edf3" textLength="25.3" lengthAdjust="spacingAndGlyphs">░ ░</text>
+<text x="473.2" y="449" fill="#e6edf3" textLength="16.9" lengthAdjust="spacingAndGlyphs">░░</text>
+<text x="506.9" y="449" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="566.0" y="449" fill="#e6edf3" textLength="25.3" lengthAdjust="spacingAndGlyphs">░ ░</text>
+<text x="43.3" y="468" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">08:00:27</text>
+<text x="237.2" y="468" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="468" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="43.3" y="487" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">10:00:14</text>
+<text x="136.0" y="487" fill="#e6edf3" textLength="16.9" lengthAdjust="spacingAndGlyphs">░░</text>
+<text x="237.2" y="487" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="405.8" y="487" fill="#e6edf3" textLength="16.9" lengthAdjust="spacingAndGlyphs">░░</text>
+<text x="506.9" y="487" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="43.3" y="506" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">12:00:01</text>
+<text x="237.2" y="506" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="506" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="43.3" y="525" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">13:59:48</text>
+<text x="237.2" y="525" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="525" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="43.3" y="544" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">15:59:35</text>
+<text x="136.0" y="544" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="211.9" y="544" fill="#e6edf3" textLength="33.7" lengthAdjust="spacingAndGlyphs">░░ █</text>
+<text x="405.8" y="544" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="481.6" y="544" fill="#e6edf3" textLength="33.7" lengthAdjust="spacingAndGlyphs">░░ █</text>
+<text x="43.3" y="563" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">17:59:22</text>
+<text x="144.4" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="237.2" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="287.8" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="329.9" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="380.5" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="414.2" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="506.9" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="557.5" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="599.7" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="650.2" y="563" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="43.3" y="582" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">19:59:09</text>
+<text x="237.2" y="582" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="506.9" y="582" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="43.3" y="601" fill="#6e7681" textLength="67.4" lengthAdjust="spacingAndGlyphs">21:58:56</text>
+<text x="195.0" y="601" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="237.2" y="601" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="372.1" y="601" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="464.8" y="601" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="506.9" y="601" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">█</text>
+<text x="641.8" y="601" fill="#e6edf3" textLength="8.4" lengthAdjust="spacingAndGlyphs">░</text>
+<text x="127.6" y="620" fill="#6e7681" textLength="691.3" lengthAdjust="spacingAndGlyphs">↑ the same fold, one row per slice of time: a steady clock draws a vertical stripe</text>
+<text x="18.0" y="658" fill="#6e7681" textLength="640.7" lengthAdjust="spacingAndGlyphs">a further sharp tick behind 6.1% of the events or more would also have shown</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkNzM0N2FjZS03MDk1LTRiOTAtOGE3Ny1jMWFlYzA1YzRlOTgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPCl1yL1Lg7y90T8dvMcX/YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkNTM2MDg2Yi0xZjIzLTQ5ZDItODc5Zi05ZTgzOWUxN2NjNThscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNormsLf/5l6GOhMjwwQ78IBQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggArv2r0o5sHt6sjJR+4IEjKS1v22S1KRFNNPQW34I3eWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIe6oYYZBEcIEW35REx0AqUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINl7ryYkEUrLNR7GUT/CaJA5Z5TK+ZtX/Qq1rFUna/MtZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS3BZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ3MzQ3YWNlLTcwOTUtNGI5MC04YTc3LWMxYWVjMDVjNGU5OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZiZGU0NzU0LThhN2UtNDlhYi1hMWNmLTdmZDAzMmY5NGQ4Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCACu/avSjmwe3qyMlH7ggSMpLW/bZLUpEU009Bbfgjd5aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsIpo45XH0hYCqg5AkAu8SVYkzS0gWiJJPIUjVBAXAOGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvgrgLkTXZ5uhEhPAT/8003a8IOknNceowQp7JHjXi7l0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB5TJc9EYf3Tc/Un2Tl2udlaKRYBdvfpbT6h+eOQwCxy91LlkU5OhaiC33TKqJrY9IAknCc3VBNF4MHqARx2P40=</c2pa:manifest></metadata></svg>

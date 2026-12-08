@@ -1,0 +1,20 @@
+# Only source code, docs, LICENSE, example data and small test data belong in the public repository.
+
+# internal only - never public
+/notes/
+SPEC.md
+*-NOTE.md
+*-BLUEPRINT.md
+*.private.md
+
+# build output
+/scruff
+/scruff.exe
+/dist/
+.DS_Store
+
+# tables made while testing (scruff -csv ... > x.csv)
+*.csv
+
+# the family's common list: notes and plans stay private, test tables stay in
+!/testdata/**/*.csv

@@ -1,0 +1,277 @@
+.TH SCRUFF 1 "2026-12-08" "scruff 0.1.0" "User Commands"
+.SH NAME
+scruff \- find the clocks hiding in a stream of timestamps
+.SH SYNOPSIS
+.B scruff
+.RI [ flags ]
+.RI [ file " ...]"
+.br
+.IB command " | scruff"
+.RI [ flags ]
+.br
+.B scruff \-at
+.I period
+.RI [ flags ]
+.RI [ file " ...]"
+.br
+.B scruff \-selftest
+.br
+.B scruff mcp
+.SH DESCRIPTION
+.B scruff
+reads one event per line, takes the timestamp out of each line, and says whether something in the
+events repeats on a clock: a cron job, an interval timer, a poller, a sleep loop, a daily or weekly
+rhythm. For each clock it gives the period with its error, the chance of seeing it in input without
+any clock, whether it is a sharp tick or a smooth cycle, how many events ride on it, when it was
+active, when the next tick is due and, for a round period that fires just after the minute, the
+cron line that fits.
+.PP
+When nothing repeats it says so, and says how faint a clock the search could still have caught.
+.PP
+The method is the pulsar search of X\-ray astronomy: the arrival times are binned, the power
+spectrum is taken (FFT), its noise floor is divided out with a running median so that bursts and a
+drifting rate do not look like long periods, the power at f, 2f, 3f ... is summed for every trial
+frequency, the lowest frequency whose comb of harmonics is complete is kept and refined on the exact
+arrival times, and the events are folded at the period. The chance is that of the best of all
+frequencies searched, so it already pays for the size of the search.
+.PP
+.B scruff
+reads only what it is given. There is no network, no cache, no configuration and no AI; the same
+input gives the same output.
+.SS Input
+Files named as arguments or with
+.BR \-i ,
+in order;
+.B \-
+is stdin. With no file, stdin is read when it is not a terminal. One timestamp per line, anywhere
+in the line:
+.IP \(bu 2
+ISO 8601 / RFC 3339:
+.BR 2026\-11\-30T00:02:07.123+01:00 ,
+also with a space, a comma, or no zone
+.IP \(bu 2
+access logs:
+.B [30/Nov/2026:00:02:07 +0100]
+.IP \(bu 2
+syslog:
+.B Nov 30 00:02:07
+(no year: the most recent past one is taken, with a warning)
+.IP \(bu 2
+a JSON Lines record: the first of the fields
+.BR ts ", " time ", " timestamp ", " @timestamp ", " datetime ", " t ", " epoch ", " date
+that holds a time, as a string or a number.
+.B fetched_at
+is never read: it is when a tool asked its source, not when the event happened.
+.IP \(bu 2
+a day
+.B yyyy\-mm\-dd
+as the first tab column or the first CSV field, as the tools of the family print it; read as
+midnight UTC
+.IP \(bu 2
+a number at the start of the line: Unix time in s, ms, \(*ms or ns (told apart by size), or plain
+seconds from any origin
+.PP
+The format seen most often wins; lines without a timestamp, and lines in another format, are
+skipped and counted in a note on stderr.
+.SH OPTIONS
+.SS Search
+.TP
+.BI \-min " period"
+Shortest period to look for. Periods are written as Go durations
+.RB ( 250ms ", " 90s ", " 5m ", " 1h30m ", " 168h )
+or as plain seconds. Default: twice the timestamp resolution, and at most about two million time
+bins over the span.
+.TP
+.BI \-max " period"
+Longest period. Default: a quarter of the span, so that at least four cycles are seen; a sixteenth
+when the event rate is not steady (see LIMITS).
+.TP
+.BI \-at " period"
+Test this one period instead of searching. The search runs first; if it finds the period, that is
+the answer. Otherwise the clocks it found are taken out and only the window of \(+-0.5/span in
+frequency around the period is tested, which needs far less evidence than a search over the whole
+spectrum. The period must be right to within about period\(S2/(2\(muspan).
+.TP
+.BI \-n " N"
+Report at most N clocks (default 3).
+.TP
+.B \-1
+Only the strongest clock.
+.TP
+.BI \-alpha " p"
+Tolerated chance of reporting a clock that is not there, per run (default 0.001). A second and a
+third clock must clear a bar a thousand times higher.
+.TP
+.B \-utc
+Read timestamps without a zone as UTC, and describe schedules in UTC. Without it they are read in
+the local zone; timestamps with a zone are always read in their own zone.
+.TP
+.BI \-unit " u"
+Unit of plain numbers:
+.BR auto " (default), " s ", " ms ", " us ", " ns .
+.SS Output
+.TP
+.B \-l
+Columns, tab separated: period, error, kind, log10_chance, events, share, cron, schedule. On a
+terminal an aligned table.
+.TP
+.B \-csv
+The same columns as CSV with a header row.
+.TP
+.B \-json
+JSON Lines: one object per clock; when there is none, one object that says so and why.
+.TP
+.B \-card
+The reading view with the fold picture, even when stdout is not a terminal.
+.TP
+.B \-plain
+One period per line, even on a terminal.
+.TP
+.B \-q
+No notes on stderr. Errors still print.
+.TP
+.B \-color
+Colours even when piped.
+.B NO_COLOR
+and
+.B TERM=dumb
+always win.
+.SS Other
+.TP
+.BI \-i " file"
+Read this file;
+.B \-
+for stdin.
+.TP
+.B \-selftest
+Simulate inputs whose answer is known (2,200 without a clock, 1,500 with one or two) and print how
+often scruff was right. Fixed seeds; two to three minutes on two cores.
+.TP
+.B \-man
+Print this page.
+.TP
+.B \-version
+Print the version.
+.TP
+.B \-h
+Print the usage on stderr.
+.SH OUTPUT
+.SS Default
+In a pipe, one line per clock found: the measured period in seconds, with as many decimals as its
+error supports. Nothing when there is no clock; the reason is a note on stderr.
+.PP
+At a terminal, the reading view: a summary of the input, then per clock its period, chance,
+kind, share, schedule and notes, and the fold picture. The top of the picture is the folded profile
+(all events wrapped around the period, two cycles side by side so a pulse on the edge is not cut in
+half); below it the same fold slice by slice in time. A clock that keeps time draws a vertical
+stripe; one that starts, stops or drifts shows it.
+.SS Columns
+.TP
+.B period
+seconds, as in the default output
+.TP
+.B error
+one standard error of the period, seconds
+.TP
+.B kind
+.B timer
+(a sharp tick: the events fill at most an eighth of the cycle) or
+.B rhythm
+(a smooth cycle)
+.TP
+.B log10_chance
+log10 of the chance of a clock this strong in input without one, all trials included
+.TP
+.B events
+events above the background riding on the clock
+.TP
+.B share
+the same as a fraction of all events
+.TP
+.B cron
+a cron line that fits, or empty
+.TP
+.B schedule
+how the clock sits on the wall clock, or what it is likely to be
+.SS JSON
+Keys in
+.BR snake_case ,
+the period first.
+.B status
+is
+.BR clock ", " no_clock " or " unusable ;
+.B reason
+says why there is no clock or no answer. Unknown values are null, never zero:
+.B round_period_seconds
+is null when the period is not a round number or is not measured sharply enough to tell;
+.B cron
+is null when no cron line fits. Every record also carries what was searched
+.RB ( min_period_seconds ", " max_period_seconds ", " tested_period_seconds ", " alpha ),
+what the search could have caught
+.RB ( detectable_sharp_fraction ", " detectable_smooth_fraction ),
+the input
+.RB ( events ", " skipped_lines ", " format ", " first_event ", " last_event ", " span_seconds ", " resolution_seconds ", " zone ),
+the spacing of the events
+.RB ( median_gap_seconds ", " gap_spread ", " evenly_spaced ),
+.BR warnings ", " source " (" input ") and " query
+(the files read, or stdin).
+.SH ENVIRONMENT
+.TP
+.B NO_COLOR
+switches colours off
+.TP
+.B TZ
+the local zone for timestamps without one (see
+.BR \-utc )
+.SH FILES
+None. scruff keeps no state.
+.SH NETWORK
+None.
+.SH "EXIT STATUS"
+.TP
+.B 0
+at least one clock was found
+.TP
+.B 1
+no clock, or the input cannot answer the question (too few events, too short, too coarse, no
+timestamps); a note on stderr says which
+.TP
+.B 2
+wrong usage, or a file could not be opened or read
+.SH LIMITS
+.IP \(bu 2
+A clock needs a share of the events: about 3% for a sharp tick among a few thousand events, more
+for a smooth cycle. Each run prints the limit for its input.
+.IP \(bu 2
+A loop whose passes vary by 20% or more no longer keeps a phase and is missed by folding; alone in
+the input it is reported as evenly spaced instead, among other events not at all.
+.IP \(bu 2
+With two clocks, the weaker is missed in about a third of the cases and sometimes reported at half
+or a third of its period.
+.IP \(bu 2
+A period needs four cycles in the input; sixteen when the event rate changes a lot over the span
+(an incident, a ramp), because such a change cannot be told from a slow rhythm.
+.IP \(bu 2
+The error of the period assumes a clock that keeps time. A loop that wanders is flagged, and its
+error is understated.
+.IP \(bu 2
+A cron line is a reading, not a proof: an interval timer started on the minute looks the same.
+.IP \(bu 2
+Schedules are read in one fixed offset; across a daylight\-saving change a daily job seems to move
+by an hour.
+.IP \(bu 2
+All events are held in memory: a million lines take a few seconds and about 200 MB.
+.SH EXAMPLES
+.nf
+grep ERROR app.log | scruff
+scruff \-l access.log
+grep ' 203.0.113.77 ' access.log | scruff \-card
+scruff \-at 5m \-json app.log
+git log \-\-format=%at | scruff \-utc
+fixing \-index ESTR \-since 2025\-01\-01 | scruff \-card
+.fi
+.SH "SEE ALSO"
+.BR bday (1),
+.BR fixing (1),
+.BR eurofx (1),
+.BR hlm (1)
