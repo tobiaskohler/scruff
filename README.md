@@ -282,3 +282,5 @@ Want to contribute? The most useful thing is a log where you know the clock and 
 
 Apache-2.0. The pulsar data is NASA's (RXTE), taken from the PINT test suite; the commit times are
 curl's public history.
+
+Made with the friendly help of Claude.
